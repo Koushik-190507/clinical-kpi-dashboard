@@ -1,5 +1,7 @@
 # Clinical Diagnostics & Laboratory KPI Dashboard
 
+**[Launch Live Interactive Dashboard](https://clinical-kpi-dashboard-lbksdymswohrqr4ikhqzsb.streamlit.app/)**
+
 An interactive **Streamlit + Plotly** healthcare analytics dashboard that connects directly to a normalized MySQL clinical repository (`labcorp_etl_db`)—with an automatic standalone demo fallback—to monitor diagnostic assay throughput, out-of-range clinical flag rates, laboratory turnaround times (TAT), and vendor data quality SLAs across **51,550+ validated lab records**.
 
 ![Dashboard Preview](assets/dashboard_preview.png)
